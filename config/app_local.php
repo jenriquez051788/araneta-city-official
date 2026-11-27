@@ -53,17 +53,17 @@ return [
 
             // 'database' => 'my_app',
 
-            'host' => '67.225.188.89',
-            'port' => '3306',
-            'username' => 'administrator_araneta-city',
-            'password' => 'At^wej.r*@PnguM',
-            'database' => 'administrator_aci-website',
-
-            // 'host' => 'localhost',
+            // 'host' => '67.225.188.89',
             // 'port' => '3306',
-            // 'username' => 'root',
-            // 'password' => 'ashley',
-            // 'database' => 'aranetacity2026',
+            // 'username' => 'administrator_araneta-city',
+            // 'password' => 'At^wej.r*@PnguM',
+            // 'database' => 'administrator_aci-website',
+
+            'host' => 'localhost',
+            'port' => '3306',
+            'username' => 'root',
+            'password' => 'ashley',
+            'database' => 'aranetacity2026',
 
 
             // 'username' => 'administrator_aci-website',
