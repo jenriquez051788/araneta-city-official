@@ -348,6 +348,28 @@ $this->assign('title', $title . ' - Araneta City');
         margin: 14px 0;
     }
 
+    .od-overview-cta {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: fit-content;
+        background: #1a1a1a;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 700;
+        padding: 11px 22px;
+        border-radius: 30px;
+        text-decoration: none;
+        margin: 22px 0 0;
+        transition: background 0.25s ease;
+    }
+
+    .od-overview-cta:hover {
+        background: #333;
+        color: #fff;
+    }
+
     /* Towers / phases pills */
     .od-towers {
         display: flex;
@@ -470,6 +492,13 @@ $this->assign('title', $title . ' - Araneta City');
         }
     }
 
+    @media (max-width: 768px) {
+        .od-overview-cta {
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+
     @media (max-width: 600px) {
         .od-hero {
             flex-direction: column;
@@ -539,6 +568,9 @@ $this->assign('title', $title . ' - Araneta City');
                                 <?php endif; ?>
                             </div>
                         </div>
+                        <a href="https://www.themanhattangardencity.com/" target="_blank" rel="noopener" class="od-overview-cta">
+                            Visit Website
+                        </a>
 
                     </div>
 
